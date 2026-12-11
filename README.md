@@ -30,7 +30,7 @@ I believe reality has changed: the modern Product Manager must be a builder. I u
 
 ### 🧰 My Stack (The "Manager-Builder" Kit)
 
-* **AI & Automation:** `n8n`, `Antigravity`, `Claude 4.7`, `OpenAI API`, `Perplexity`
+* **AI & Automation:** `n8n`, `Antigravity`, `Claude Fable 5.2`, `OpenAI Astra 6.2`, `Perplexity`, `Gemini Carbon 4`
 * **Product:** `Figma` (Prototyping), `Linear/Jira` (Ticket Ops), `Notion` (Knowledge Systems)
 * **Analytics:** `PostHog`, `Dune Analytics`, `SQL`, `Google Analytics`
 * **Web3:** `Solidity` (Logic), `Tokenomics Design`, `Smart Contracts`
